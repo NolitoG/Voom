@@ -1,0 +1,40 @@
+VOOM — App iOS (WKWebView) + front Next.js
+==========================================
+
+OPCIÓN A — Ver el flujo completo Next.js (recomendado)
+------------------------------------------------------
+1. Terminal:
+     cd frontend
+     npm install
+     npm run dev
+     (o npm run dev:xcode → pulsa i para compilar y lanzar en el Simulador; x solo abre Xcode;
+      npm run ios:sim compila y lanza sin Next; npm run open:xcode solo abre Xcode)
+
+   Asegúrate de que VoomWebURL en Info.plist use el MISMO puerto (y ruta) que Next:
+   por defecto http://127.0.0.1:3000/onboarding (flujo Empezar → registro / login → mapa). Si Next usa 3001, cambia el puerto.
+
+2. Simulador iOS: en Info.plist ya viene VoomWebURL = http://127.0.0.1:3000
+   Desde frontend: npm run ios:sim  o  npm run dev:xcode y pulsa i.
+   O abre VoomParking.xcodeproj en Xcode y pulsa Run.
+
+3. iPhone físico (misma WiFi que tu Mac):
+     npm run dev:lan
+   En Info.plist cambia VoomWebURL a http://TU_IP_MAC:3000
+   (IP en Mac: Preferencias del Sistema → Red, o terminal: ipconfig getifaddr en0)
+
+4. Producción (Vercel): despliega la carpeta frontend (ver frontend/DEPLOY.txt).
+   Pon en VoomWebURL tu https://....vercel.app (sin / al final).
+
+OPCIÓN B — Solo HTML embebido (sin Next)
+-----------------------------------------
+En Info.plist vacía el valor de VoomWebURL (cadena vacía).
+La app cargará Web/onboarding.html desde el bundle.
+
+Notas
+-----
+- NSAllowsLocalNetworking permite http://127.0.0.1 y tu LAN en desarrollo.
+- Firma: elige tu Team en Signing & Capabilities para dispositivo real.
+- Un solo simulador: el script `npm run ios:sim` / tecla `i` apaga el resto antes de arrancar el
+  dispositivo (VOOM_SIM_DEVICE). Si quieres varios a la vez: export VOOM_SIM_KEEP_OTHERS=1
+- Pantalla en blanco con VoomWebURL: casi siempre Next parado o puerto distinto al del plist.
+  `npm run dev` ya escucha en 0.0.0.0 para el simulador; al fallar la carga verás un mensaje en la app.

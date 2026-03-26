@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VOOM - Encuentra parqueadero fácil</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2463eb",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<!-- Main Container (Mobile Frame) -->
+<div class="relative flex h-screen w-full max-w-[480px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-hidden">
+<!-- Header -->
+<div class="flex items-center p-6 justify-between z-10">
+<div class="text-primary w-12 flex items-center">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold tracking-tight text-center flex-1 pr-12">VOOM</h2>
+</div>
+<!-- Hero Section with Map Illustration -->
+<div class="flex-1 flex flex-col items-center justify-center px-6 @container">
+<div class="w-full h-full max-h-[397px] relative mb-8">
+<!-- Map Decorative Element -->
+<div class="absolute inset-0 bg-primary/5 rounded-xl border border-primary/10 overflow-hidden">
+<div class="absolute inset-0 opacity-40" data-alt="Minimalist street map of Medellin Colombia" data-location="Medellin" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCqc8-EODeMU05jbgChdQPP3vU6BOu81iyZ4rABz85PgRVvwhuj6g1gy1JAe7NY1-md2_IKd-nhxZgfk1aKtfbNPDnm3aiEvz2hrcjnT8KMjS-1Rwpgtho9y6y75TcJ5Np-JB-iZ1HLGOGF1KuUo_6YtLL3oijxOt53Esr_coDcv49hfU8AF9glZlUQVF4T9W3_FqGOkyWHWCQGFQXu8KCk3jN9oKYPPcUn999riUV7i1_qmgwmjjeILLgvW8TFAUXZodX2XmEwiRs"); background-size: cover; background-position: center;'></div>
+<!-- Decorative Floating Pin -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+<div class="bg-primary p-3 rounded-full shadow-lg shadow-primary/40 text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">directions_car</span>
+</div>
+<div class="w-1 h-4 bg-primary rounded-full mt-[-2px]"></div>
+</div>
+<!-- Subtle Radial Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-background-light dark:from-background-dark via-transparent to-transparent"></div>
+</div>
+</div>
+<!-- Onboarding Content -->
+<div class="text-center space-y-4">
+<h1 class="text-slate-900 dark:text-white text-4xl font-bold leading-tight tracking-tight">
+                    Encuentra <span class="text-primary">parqueadero</span> fácil
+                </h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg font-normal leading-relaxed">
+                    La forma más rápida y segura de parquear en Medellín y el Valle de Aburrá.
+                </p>
+</div>
+<!-- Pagination Dots -->
+<div class="flex flex-row items-center justify-center gap-3 py-10">
+<div class="h-2.5 w-6 rounded-full bg-primary"></div>
+<div class="h-2.5 w-2.5 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+<div class="h-2.5 w-2.5 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</div>
+</div>
+<!-- Bottom Action Area -->
+<div class="p-6 pb-12 w-full space-y-4">
+<button class="w-full bg-primary hover:bg-blue-700 text-white py-5 rounded-xl font-bold text-lg transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2">
+                Empezar
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="w-full bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 py-4 rounded-xl font-semibold text-base transition-all">
+                Ya tengo cuenta
+            </button>
+</div>
+<!-- Floating Decorative Element -->
+<div class="absolute -bottom-24 -left-24 w-64 h-64 bg-primary/10 rounded-full blur-3xl pointer-events-none"></div>
+</div>
+</body></html>

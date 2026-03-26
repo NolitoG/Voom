@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2463eb",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<title>VOOM - My Reservations</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-4 border-b border-primary/10">
+<div class="flex items-center justify-between">
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight">Reservations</h1>
+<button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="mt-6 flex bg-primary/5 dark:bg-primary/10 p-1 rounded-full">
+<button class="flex-1 py-2 px-4 rounded-full bg-primary text-white text-sm font-semibold shadow-sm transition-all">
+                    Active
+                </button>
+<button class="flex-1 py-2 px-4 rounded-full text-slate-500 dark:text-slate-400 text-sm font-semibold transition-all">
+                    Past
+                </button>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<section class="p-4 space-y-4">
+<div class="flex items-center justify-between">
+<h2 class="text-sm font-bold uppercase tracking-wider text-primary/70">Current Session</h2>
+<span class="flex h-2 w-2 rounded-full bg-green-500 animate-pulse"></span>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-slate-900 border border-primary/10 shadow-sm transition-all hover:shadow-md">
+<div class="p-4 flex gap-4">
+<div class="h-24 w-24 shrink-0 overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
+<img class="h-full w-full object-cover" data-alt="Modern urban parking lot with clean lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZIAoTMOWctr3WhOe_g6MVL4qkxY1wqlciv_34V4KT3p9JcB-9KtOItgT_fMHph-YneHgIooNCSGr3XUc7TvYQskhNT3HVGWWqnm3r6nCxDqwg7HeyaGspuY01OmA9G1UYKipJytflw3JsFHJmceciMF1QkEqwxpJOCL-_HcfvCOYP7oBQDSD7MV_vqpD6HEvtgH6knGv_frLaWBE7k6_DoH_YcmXpFhp2tPWnlQBPLoTBQV688FX8Teb2QWkRB4DAgWxna7WgSts"/>
+</div>
+<div class="flex flex-col justify-between flex-1">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="text-[10px] font-bold uppercase text-primary bg-primary/10 px-2 py-0.5 rounded">Confirmed</span>
+<span class="text-xs font-medium text-slate-400">#VO-8821</span>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-white">Parqueadero Laureles</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">schedule</span> Ends 5:00 PM
+                                </p>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 text-xs font-bold py-2 rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-colors">
+                                    View Details
+                                </button>
+<button class="size-8 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-sm">directions</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="p-4 space-y-4">
+<h2 class="text-sm font-bold uppercase tracking-wider text-slate-400">History</h2>
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="p-4 flex gap-4">
+<div class="h-20 w-20 shrink-0 overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
+<img class="h-full w-full object-cover grayscale opacity-80" data-alt="Luxury mall parking entrance view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsdyxC6XNCrGlSJlCFYF3F5wsNsfSYnlG-ZTed6gUV8MTsvX6Uy5gmu0S6GAKcRJHnFBvM5AijX0_DudRDP7TuLgvpR5AcWuQnufdVTlDpcVAVeMHpTDmcPpB0aEyqxfWG0iHqLNXqKKZNLAQnA2SlWNvsg87pAFebCPhBgl_Ilv_MN8nw-auDyFohwMioyvkHnyUEJTUfWBrqnhZ_qP6OBrcCI_raj_mpRY2dq3sRBOXB-uCh5d87Cr9QyHTxC3sdaGvuB8iZtT4"/>
+</div>
+<div class="flex flex-col justify-between flex-1">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="text-[10px] font-bold uppercase text-slate-500 bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded">Completed</span>
+<span class="text-xs font-medium text-slate-400">Oct 12</span>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-white">Envigado Mall</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">2h 15m • $4.50</p>
+</div>
+<div class="flex items-center justify-between">
+<button class="text-xs font-bold py-2 px-4 rounded-full bg-primary text-white hover:bg-primary/90 transition-colors">
+                                    Rebook
+                                </button>
+<div class="flex items-center text-amber-500">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="text-xs font-bold ml-0.5">4.8</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="p-4 flex gap-4">
+<div class="h-20 w-20 shrink-0 overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
+<img class="h-full w-full object-cover grayscale opacity-80" data-alt="Underground parking structure interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-vtz0X95v8lQKMVDPpJVpvNxEgRmmlKACsbhvnWcQ8CQgxE_fgiYlOWa_kjTqj-1-daIrKZFf-V8IoF9wIzr_9UdxdDgbTxiQJVCP56w9a5YcreEFHIi8d0yQuaQNOZGoi2vdHovNjZdQnzRgjbXVDDkMXFZ_1yvMe-UGK2Le0WgdECfNrLPK4M2A-1VoWloWTAEqC3DgWfrBiLxKzyOaFRxUrgxZSzrJNKiRY_uABmiKaFp7_g_n4qP3DZvdb5XQ4tvKXqxWzjE"/>
+</div>
+<div class="flex flex-col justify-between flex-1">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="text-[10px] font-bold uppercase text-slate-500 bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded">Completed</span>
+<span class="text-xs font-medium text-slate-400">Oct 08</span>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-white">City Plaza Parking</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">4h 00m • $8.00</p>
+</div>
+<div class="flex items-center justify-between">
+<button class="text-xs font-bold py-2 px-4 rounded-full bg-primary text-white hover:bg-primary/90 transition-colors">
+                                    Rebook
+                                </button>
+<button class="text-xs font-semibold text-primary">Add Review</button>
+</div>
+</div>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="p-4 flex gap-4">
+<div class="h-20 w-20 shrink-0 overflow-hidden rounded-lg bg-slate-200 dark:bg-slate-800">
+<img class="h-full w-full object-cover grayscale opacity-80" data-alt="Surface parking lot at sunset" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArfEwCyeOF_nUFZAwB6dMDWyuRylWcd3N9v_dfT1fUlGiicvkKuIhHqAZgn5OVYK75z8PaN1niTKQ7v2w1g5fIyTctqFknBSVlRXKCMKy0xP1NF3PYDPrHNjvX4hHWup2ZCHcFG7jJWICfJh80eeUPYUaRZ3K8uef499dcesOV4YCtkYQrn5VS_zsy0iuAAzZOhGTALEtTujJyPcadCw47H3jnvI8Z3_IoSyRSvY7rlSLoYM6ZXLID53p9f2u5U9_Z_cK1X3uFJm0"/>
+</div>
+<div class="flex flex-col justify-between flex-1">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="text-[10px] font-bold uppercase text-red-500 bg-red-100 dark:bg-red-900/30 px-2 py-0.5 rounded">Cancelled</span>
+<span class="text-xs font-medium text-slate-400">Oct 05</span>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-white">Stadium West Lot</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400">Refunded • $0.00</p>
+</div>
+<div class="flex items-center justify-between">
+<button class="text-xs font-bold py-2 px-4 rounded-full bg-primary text-white hover:bg-primary/90 transition-colors">
+                                    Rebook
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<nav class="absolute bottom-0 left-0 right-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 px-6 py-2 flex items-center justify-between z-20">
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[10px] font-medium">Explore</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">bookmark</span>
+<span class="text-[10px] font-bold">Saved</span>
+</a>
+<div class="relative -top-6">
+<button class="size-12 rounded-full bg-primary text-white shadow-lg flex items-center justify-center ring-4 ring-background-light dark:ring-background-dark">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="text-[10px] font-medium">Activity</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

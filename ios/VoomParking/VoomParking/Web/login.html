@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2463eb",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>VOOM - Urban Parking</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col items-center justify-between overflow-x-hidden p-4">
+<!-- Top App Bar Area -->
+<div class="flex w-full max-w-[480px] items-center justify-between py-4">
+<a href="onboarding.html" class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-start no-underline" aria-label="Volver">
+<span class="material-symbols-outlined cursor-pointer">arrow_back</span>
+</a>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12 uppercase tracking-widest">VOOM</h2>
+</div>
+<!-- Hero Section -->
+<div class="flex flex-col items-center w-full max-w-[480px] flex-grow justify-center gap-8">
+<div class="w-full @container">
+<div class="relative w-full aspect-[4/3] rounded-xl overflow-hidden shadow-lg shadow-primary/10">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-primary/5"></div>
+<img alt="Modern urban parking garage architecture" class="w-full h-full object-cover mix-blend-overlay" data-alt="Modern urban parking garage architecture with clean lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmC3zp9iPBluyyhe0dXe4ObjAbzuKmFSf9UMVqK8OTI777wYU9zVNJRkRZeL7iXswgKa5lC8Jyg348FFp-LTTPDTA_nh9c7xfGjponVWYrFQCGo7cXJvG9o0PqPl3GGFeuIpxCcBeh9brr7EoiyAUoPYZxquZ4JsAMLkZ6MHjDn5HV_1S_OIheoQb8mtxZOYBI4Bf4eK63hopZvD996GxbGVnNex6MAE-CkEuCoel7yU_UHwdmb7w_IHwVnPhOgH6g8DS6QwCI024"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-white/90 dark:bg-slate-900/90 p-6 rounded-full shadow-2xl">
+<span class="material-symbols-outlined text-primary text-5xl">local_parking</span>
+</div>
+</div>
+</div>
+</div>
+<div class="text-center space-y-2">
+<h1 class="text-slate-900 dark:text-slate-100 text-4xl font-extrabold tracking-tight">Bienvenido a VOOM</h1>
+<p class="text-slate-500 dark:text-slate-400 text-lg">Parqueo urbano de forma simple y rápida.</p>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col w-full gap-4 pt-4">
+<button class="flex w-full cursor-pointer items-center justify-center gap-3 overflow-hidden rounded-full h-14 px-6 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 border border-slate-200 dark:border-slate-700 font-bold shadow-sm transition-all hover:shadow-md">
+<img alt="Google logo" class="w-6 h-6" data-alt="Google colorful logo icon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxcufh6KMYahXyzDzTbG7USCQNeVH-hDBqooGhY6ldzqXdMDSNhtDnAdMxPHynf6l3gW5CR2wo2SudceHEi8ueo9cAe75ENSFRVj8pNcYnIAUKAnPbbraQWDtVRnuHjV-iBCKpjGf9XmaHzpdCLdkNlhxnHwLd-poC0KG8JgDYjlnjh62ufTMkrAFqM9NIwcI6Lv6AtKbp3qfsDHpDDf2gZCUhNkBFXHmtx2ABuJXhBYvYQyXWH5X4ROPo-OKEVAC4t9NHCtGMPH0"/>
+<span>Continuar con Google</span>
+</button>
+<a href="login_email.html" class="flex w-full cursor-pointer items-center justify-center gap-3 overflow-hidden rounded-full h-14 px-6 bg-primary text-white font-bold shadow-lg shadow-primary/20 transition-all hover:bg-primary/90 no-underline">
+<span class="material-symbols-outlined">mail</span>
+<span>Continuar con Correo</span>
+</a>
+<a href="login_email.html" class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 px-6 bg-transparent text-slate-600 dark:text-slate-400 font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors no-underline">
+<span>Iniciar sesión con Usuario</span>
+</a>
+</div>
+</div>
+<!-- Footer / Signup Link -->
+<div class="w-full max-w-[480px] py-8 text-center">
+<p class="text-slate-500 dark:text-slate-400 font-medium">
+                ¿No tienes una cuenta? 
+                <a class="text-primary font-bold hover:underline" href="register.html">Regístrate</a>
+</p>
+<div class="mt-6 flex justify-center gap-6 text-xs text-slate-400 uppercase tracking-widest">
+<a class="hover:text-primary" href="#">TÉRMINOS</a>
+<a class="hover:text-primary" href="#">PRIVACIDAD</a>
+<a class="hover:text-primary" href="#">AYUDA</a>
+</div>
+</div>
+</div>
+</body></html>

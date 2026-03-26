@@ -1,0 +1,39 @@
+VOOM — Desplegar en Vercel
+==========================
+
+1. Crea un proyecto en https://vercel.com e importa este repo (o sube la carpeta).
+
+2. En el dashboard de Vercel → Project → Settings → General:
+   - Root Directory: frontend
+   (si el repo solo contiene "frontend", déjalo en ".")
+
+3. Framework: Next.js (auto). Build: npm run build. Output: .next (default).
+
+4. Deploy. Copia la URL (ej. https://voom-xxx.vercel.app).
+
+5. En Xcode, en Info.plist, clave VoomWebURL → pega esa URL (https, sin barra final).
+
+iPhone físico en la misma WiFi (servidor en tu Mac)
+----------------------------------------------------
+En terminal, desde /frontend:
+  npm run dev:lan
+
+En la Mac, averigua tu IP (Wi‑Fi): Preferencias del Sistema → Red, o `ipconfig getifaddr en0`
+
+En Info.plist → VoomWebURL:
+  http://TU_IP_LOCAL:3000
+  (ej. http://192.168.1.42:3000)
+
+Simulador iOS + Next en la misma Mac
+------------------------------------
+  npm run dev
+  o bien: npm run dev:xcode   (tecla i = compilar y lanzar en Simulador; x = solo Xcode)
+  npm run ios:sim             (compila e instala en el simulador sin arrancar Next)
+  npm run open:xcode          (abre Xcode sin arrancar Next)
+
+  VoomWebURL en Info.plist: mismo puerto que Next; entrada al flujo p. ej.
+  http://127.0.0.1:3000/onboarding  (luego registro/login → /explore). Con 3001, cambia el puerto.
+
+HTML embebido (sin Next)
+-------------------------
+Borra el valor de VoomWebURL (cadena vacía) para usar la carpeta Web/ del bundle.

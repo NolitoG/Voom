@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Variables locales (nunca subir secretos)
+.env
+.env.*
+!.env.example
+frontend/.env*.local
+
+# Build script iOS (derivados locales)
+frontend/.ios-derived/
+
+# Xcode / iOS
+**/xcuserdata/
+**/*.xcuserstate
+**/DerivedData/
+**/.derived/
+ios/**/.derived/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
